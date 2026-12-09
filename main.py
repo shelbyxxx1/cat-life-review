@@ -1,3 +1,5 @@
+"""Write one line of a cat's review of its human's life to /output/entry.txt."""
+
 import os
 from pathlib import Path
 
